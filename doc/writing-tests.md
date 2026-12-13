@@ -180,10 +180,10 @@ Here are some things to do and think about when you're writing tests.
    You don't need to cover invalid arities; the runtime checks that for us.
 2. Think about the functionality implemented by this function.
    Fundamentally, what is this function supposed to do?
-3. Look up the function at [clojuredocs.org](clojuredocs.org).
+3. Look up the function at [clojuredocs.org](https://clojuredocs.org/).
    Read through the documentation string to make sure you understand exactly what the function does and what it *promises*.
    You need to ensure that you test the *promise*.
-4. Review the examples on the [clojuredocs.org](clojuredocs.org) page for the function.
+4. Review the examples on the [clojuredocs.org](https://clojuredocs.org/) page for the function.
    That might give you some ideas of tests that would exercise the functionality.
 5. Write test cases that exercise that base functionality.
    These are the common cases.
@@ -287,4 +287,3 @@ Be aware of these issues.
 ## Resources
 
 * `#clojure-test-suite` on [Clojurians Slack](https://clojurians.slack.com)
-* [clojuredocs.org](https://clojuredocs.org)
