@@ -39,7 +39,7 @@ For this section, we assume:
 ### Selecting a Function to Test
 
 First, you'll need to select a Clojure function to test.
-You can select a currently-untested function by browsing the [Issues section](https://github.com/jank-lang/clojure-test-suite/issues) of the Clojure Test Suite project on Github.
+You can select a currently-untested function by browsing the [Issues section](https://github.com/clojurenative/clojure-test-suite/issues) of the Clojure Test Suite project on Github.
 Look for issues that are named with a Clojure function (e.g., `clojure.core/foo`).
 When a PR is merged it adds tests for a given function and the corresponding issue will be closed.
 
